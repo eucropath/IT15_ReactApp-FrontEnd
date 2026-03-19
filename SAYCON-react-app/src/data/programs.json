@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "code": "BSIT",
+    "name": "Bachelor of Science in Information Technology",
+    "type": "Bachelor's",
+    "duration": "4 years",
+    "totalUnits": 148,
+    "status": "Active",
+    "description": "A program that equips students with the skills to design, implement, and manage IT systems and software applications.",
+    "dateAdded": "2024-01-10",
+    "yearLevels": {
+      "1st Year": ["IT101", "IT102", "IT103", "GE101"],
+      "2nd Year": ["IT201", "IT202", "IT203", "GE201"],
+      "3rd Year": ["IT301", "IT302", "IT303"],
+      "4th Year": ["IT401", "IT402", "IT403"]
+    }
+  },
+  {
+    "id": 2,
+    "code": "BSCS",
+    "name": "Bachelor of Science in Computer Science",
+    "type": "Bachelor's",
+    "duration": "4 years",
+    "totalUnits": 152,
+    "status": "Active",
+    "description": "A program focused on the theoretical foundations of computing, algorithms, and advanced software development.",
+    "dateAdded": "2024-02-05",
+    "yearLevels": {
+      "1st Year": ["CS101", "CS102", "GE101"],
+      "2nd Year": ["CS201", "CS202", "CS203"],
+      "3rd Year": ["CS301", "CS302"],
+      "4th Year": ["CS401", "CS402"]
+    }
+  },
+  {
+    "id": 3,
+    "code": "BSISE",
+    "name": "Bachelor of Science in Information Systems Engineering",
+    "type": "Bachelor's",
+    "duration": "4 years",
+    "totalUnits": 144,
+    "status": "Active",
+    "description": "A program that bridges IT and business, focusing on enterprise systems and data management.",
+    "dateAdded": "2024-03-01",
+    "yearLevels": {
+      "1st Year": ["IS101", "IS102"],
+      "2nd Year": ["IS201", "IS202"],
+      "3rd Year": ["IS301", "IS302"],
+      "4th Year": ["IS401", "IS402"]
+    }
+  },
+  {
+    "id": 4,
+    "code": "DIT",
+    "name": "Diploma in Information Technology",
+    "type": "Diploma",
+    "duration": "2 years",
+    "totalUnits": 72,
+    "status": "Phased Out",
+    "description": "A short-term diploma program for technical IT skills.",
+    "dateAdded": "2023-06-15",
+    "yearLevels": {
+      "1st Year": ["DT101", "DT102"],
+      "2nd Year": ["DT201", "DT202"]
+    }
+  },
+  {
+    "id": 5,
+    "code": "BSACT",
+    "name": "Bachelor of Science in Accountancy",
+    "type": "Bachelor's",
+    "duration": "5 years",
+    "totalUnits": 176,
+    "status": "Under Review",
+    "description": "A professional program that prepares students for the CPA licensure examination.",
+    "dateAdded": "2024-04-20",
+    "yearLevels": {
+      "1st Year": ["AC101", "AC102"],
+      "2nd Year": ["AC201", "AC202"],
+      "3rd Year": ["AC301"],
+      "4th Year": ["AC401"],
+      "5th Year": ["AC501"]
+    }
+  }
+]
